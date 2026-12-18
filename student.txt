@@ -1,0 +1,5 @@
+# รูปแบบ: username,fullname,group,email
+username,fullname,group,email
+somchai,Somchai Jaidee,developers,somchai@example.com
+suda,Suda Rakchart,accounting,suda@example.com
+anucha,Anucha Dee,,anucha@example.com
